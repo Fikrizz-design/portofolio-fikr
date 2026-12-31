@@ -1,0 +1,14 @@
+{
+  "name": "RisetKu — Arsip & Laboratorium Pribadi",
+  "short_name": "RisetKu",
+  "description": "Ruang kerja pribadi untuk analisis, jurnal, paper, kompetensi, slide, dan jejaring riset.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3ece5",
+  "theme_color": "#f9a69d",
+  "lang": "id",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
